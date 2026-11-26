@@ -221,11 +221,11 @@ def mostrar_menu(fila, recetas, minuto):
 
 def main():
     st.set_page_config(
-        page_title='Mi Menú de Hoy - David Ortega',
+        page_title='Mi Menú de Hoy - Jaquelin Constantino',
         page_icon='🍽️',
         layout='centered'
     )
-    st.title('Mi menú de hoy - David Ortega')
+    st.title('Mi menú de hoy - Jaquelin Constantino')
     st.write('Consulta los horarios, alimentos y cantidades de tu documento.')
     # CORREGIDO: 'xlsx' en minúsculas
     archivo = st.file_uploader('Cargar mi Excel', type=['xlsx'], accept_multiple_files=False)
